@@ -3,8 +3,10 @@
 A free, static practice site aligned with the four AWS Certified Solutions Architect – Associate (SAA-C03) exam domains. It does not need an account, an API key, a backend or any paid packages.
 
 - Choose one or more domains and generate a random set of 15, 25 or 65 non-repeating questions, where the pool permits. Mixed-domain sets can use the official exam weights.
-- Review as you go or see the explanations at the end. Multiple-answer questions require all correct choices. Retry missed questions or switch to the flashcards.
-- Progress is saved only in your browser. Raw practice percentages do not map to AWS's scaled exam result.
+- Track elapsed time per question. Timed sets allocate two minutes per question (30, 50, or 130 minutes); the quiz submits saved answers at expiry. Untimed sets also track elapsed time.
+- Review missed, all, or slow questions. Compare your choices with the correct answers, open the suggested AWS reading, retry your misses, or drill a weak domain.
+- Use the AWS docs bank for 12 additional original questions; the reading guide links to 14 targeted AWS documentation pages. Flashcards remain available by domain.
+- Scores and detailed reviews of completed sets are saved only in your browser. Raw practice percentages do not map to AWS's scaled exam result.
 
 ## Run or publish
 
