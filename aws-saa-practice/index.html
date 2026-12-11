@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101b2d">
+<meta name="description" content="Free AWS Solutions Architect Associate practice questions and flashcards, organised by SAA-C03 exam domain.">
+<title>SAA-C03 Practice Lab</title>
+<link rel="stylesheet" href="./style.css">
+<script defer src="./community-1.js"></script>
+<script defer src="./community-2.js"></script>
+<script defer src="./community-3.js"></script>
+<script defer src="./community-4.js"></script>
+<script defer src="./material.js"></script>
+<script defer src="./app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="bar">
+  <a class="brand" href="#practice"><span class="mark" aria-hidden="true">↗</span> <span>Practice Lab <small>SAA-C03</small></span></a>
+  <nav aria-label="Main"><a href="#practice" data-view="practice">Practice</a><a href="#flashcards" data-view="flashcards">Flashcards</a><a href="#resources" data-view="resources">Resources</a></nav>
+</div></header>
+<main id="main" class="wrap">
+  <section id="practice" class="page" aria-labelledby="practice-title">
+    <div id="setup">
+      <div class="hero">
+        <p class="eyebrow">AWS SOLUTIONS ARCHITECT ASSOCIATE</p>
+        <h1 id="practice-title">Think like an architect.</h1>
+        <p class="intro">Drill one domain or mix all four. Get the reasoning behind each answer and practise the topics you miss.</p>
+        <div class="facts"><span id="bank-count">Question bank</span><span id="card-count">Flashcards</span><span>No account required</span></div>
+      </div>
+      <div class="grid">
+        <form class="panel" id="config">
+          <fieldset><legend>1. Choose your domains</legend><p class="muted compact">Exam weights are shown next to each domain.</p><div id="domains" class="domains"></div></fieldset>
+          <fieldset><legend>2. Choose a set</legend><div class="sizes">
+            <label><input type="radio" name="size" value="15" checked><span><b>15</b> Quick drill</span></label>
+            <label><input type="radio" name="size" value="25"><span><b>25</b> Practice set</span></label>
+            <label><input type="radio" name="size" value="65"><span><b>65</b> Full-length practice</span></label>
+          </div></fieldset>
+          <label class="tick"><input id="weighted" type="checkbox" checked> Mix questions using AWS’s domain weights</label>
+          <label class="tick"><input id="endReview" type="checkbox"> Show answers at the end</label>
+          <p id="available" class="muted compact" aria-live="polite"></p>
+          <button class="primary" id="start" type="submit">Start practice <span aria-hidden="true">→</span></button>
+        </form>
+        <aside class="panel plan">
+          <p class="eyebrow">YOUR PROGRESS</p><h2>Know what to revisit</h2>
+          <div id="history"></div>
+          <a href="#flashcards" class="pill">Open flashcards <span aria-hidden="true">→</span></a>
+          <p class="muted tiny">Progress stays in this browser. The site does not send answers or scores anywhere.</p>
+        </aside>
+      </div>
+    </div>
+    <div id="session" hidden></div>
+  </section>
+  <section id="flashcards" class="page" aria-labelledby="flash-title" hidden>
+    <div class="hero short"><p class="eyebrow">ACTIVE RECALL</p><h1 id="flash-title">Flashcards</h1><p class="intro">Try saying the answer before you reveal it. Filter by domain or shuffle the deck.</p></div>
+    <div class="panel flash"><div class="toolbar"><label for="flashDomain">Domain</label><select id="flashDomain"></select><button id="shuffleCards" class="secondary" type="button">Shuffle</button></div><div id="deck"></div></div>
+  </section>
+  <section id="resources" class="page" aria-labelledby="resources-title" hidden>
+    <div class="hero short"><p class="eyebrow">FREE STUDY MATERIAL</p><h1 id="resources-title">Resource shelf</h1><p class="intro">Use the official guide as your checklist. These links are supplementary; some providers require a free account.</p></div>
+    <div class="panel" style="margin-bottom:1rem">
+      <h2>What to revise in each domain</h2>
+      <ul>
+        <li><b>Secure · 30%</b> — IAM and cross-account access, private networking, encryption, and data protection.</li>
+        <li><b>Resilient · 26%</b> — decoupling, availability zones, backups, recovery objectives, and failover patterns.</li>
+        <li><b>High-performing · 24%</b> — storage choice, scaling, databases, caching, connectivity, and data ingestion.</li>
+        <li><b>Cost-optimized · 20%</b> — storage tiers, capacity and purchase options, database costs, and transfer charges.</li>
+      </ul>
+    </div>
+    <div class="resource-grid">
+      <article class="panel"><p class="eyebrow">OFFICIAL · NO SIGN-IN</p><h2>AWS exam guide</h2><p>Review domain tasks, the current exam scope and changes. Guide v1.1 was published October 29, 2026.</p><a href="https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/">Read the exam guide ↗</a><br><a href="https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-revisions.html">See revisions ↗</a></article>
+      <article class="panel"><p class="eyebrow">OFFICIAL · FREE ACCOUNT</p><h2>AWS practice question set</h2><p>Look for the free official question set. The longer official practice exam and some training may require a subscription.</p><a href="https://skillbuilder.aws/category/exam-prep/solutions-architect-associate-SAA-C03">Open AWS Skill Builder ↗</a></article>
+      <article class="panel"><p class="eyebrow">COMMUNITY · NO SIGN-IN</p><h2>Open practice bank</h2><p>Scenario questions by zghanw power the question bank in this site. Open-source practice, not actual AWS exam questions.</p><a href="https://github.com/zghanw/aws-solutions-architect-associate">See the original project ↗</a><br><a href="./THIRD-PARTY-NOTICES.txt">Attribution and license ↗</a></article>
+      <article class="panel"><p class="eyebrow">FREE SAMPLER · ACCOUNT</p><h2>Tutorials Dojo</h2><p>Try its free SAA-C03 sampler. The paid bundles are optional.</p><a href="https://portal.tutorialsdojo.com/product/free-aws-certified-solutions-architect-associate-practice-exams-sampler/">Open the free sampler ↗</a></article>
+      <article class="panel"><p class="eyebrow">VIDEO · FREE</p><h2>Andrew Brown / freeCodeCamp</h2><p>Use the chapter list for weak topics. This course predates the latest guide revision, so check service details against AWS docs.</p><a href="https://www.youtube.com/watch?v=c3Cn4xYfxJY">Watch the SAA-C03 course ↗</a></article>
+      <article class="panel"><p class="eyebrow">STUDY ORDER</p><h2>Start with a diagnostic</h2><p>Run a weighted 25-question set. Review your weakest domain, drill 15 questions on it, then try another mixed set.</p><a href="#practice">Start a drill →</a></article>
+    </div>
+  </section>
+</main>
+<footer class="wrap footer"><span>Independent study tool. Not endorsed by AWS.</span><span>Aligned to the AWS guide checked December 11, 2026.</span></footer>
+<noscript><p class="wrap">JavaScript is needed to run quizzes and flashcards. The resource links are in the page source.</p></noscript>
+</body></html>
