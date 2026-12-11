@@ -4,7 +4,7 @@
   const official=window.AWS_DOCS;
   const pool=[...(window.COMMUNITY || []),...official.questions];
   const guideRoot='https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/';
-  const domainLinks={secure:'saa-03-domain1.html',resilient:'saa-03-domain2.html',performance:'saa-03-domain3.html',cost:'saa-03-domain4.html'};
+  const domainLinks={secure:'solutions-architect-associate-03-domain1.html',resilient:'solutions-architect-associate-03-domain2.html',performance:'solutions-architect-associate-03-domain3.html',cost:'solutions-architect-associate-03-domain4.html'};
   const topicFor=q=>official.topics.find(t=>t.id===q.doc)||official.topics.find(t=>t.related.includes(q.id));
   const keyQuestions=new Map(pool.map(q=>[q.id,q]));
   const pace=120;
